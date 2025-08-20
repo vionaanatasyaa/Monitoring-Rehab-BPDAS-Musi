@@ -1,0 +1,8 @@
+# The URL rewrite rules are for Apache Web Server.
+# If you are using Nginx or other web server, please see the user guide.
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Mengarahkan semua request ke folder public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

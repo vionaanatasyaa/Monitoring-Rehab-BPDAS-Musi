@@ -1,0 +1,12 @@
+# The RewriteBase must be set to the path of your CodeIgniter public folder relative to your web server's document root.
+# If your project is directly in htdocs (e.g., http://localhost/), then it might be /public/.
+# If your project is in a subfolder (e.g., http://localhost/belajarci46/), then it should be /belajarci46/public/.
+# Make sure to include the trailing slash!
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php/$1 [L]
+</IfModule>
